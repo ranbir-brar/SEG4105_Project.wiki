@@ -1,0 +1,2 @@
+# About
+- Our Capstone project aims to create a generalized app for children undergoing surgery at the Children's Hospital of Eastern Ontario (CHEO) and the Stollery Children's Hospital. This app provides essential pre-operative and post-operative information for elective surgeries, ensuring that young patients and their families have the support and guidance they need during a challenging time.
