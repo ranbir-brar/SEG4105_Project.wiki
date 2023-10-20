@@ -1,1 +1,1 @@
-Welcome to the SEG4105_Project wiki!
+- This is the wiki containing the required details for Deliverable 2 and 3 for the SEG4105 course
