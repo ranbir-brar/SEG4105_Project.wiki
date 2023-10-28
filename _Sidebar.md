@@ -2,3 +2,4 @@
 1. [Contributors](https://github.com/ranbir-brar/SEG4105_Project/wiki/Contributors)
 1. [About](https://github.com/ranbir-brar/SEG4105_Project/wiki/About)
 1. [Betting Table](https://github.com/ranbir-brar/SEG4105_Project/wiki/Betting-Table)
+1. [Kick-off Meeting](https://github.com/ranbir-brar/SEG4105_Project/wiki/Kick%E2%80%90Off-Meeting)
