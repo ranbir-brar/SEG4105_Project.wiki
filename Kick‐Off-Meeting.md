@@ -1,4 +1,4 @@
-# Kick-Off meeting minutes
+# Kick-Off meeting minutes (October 28)
 - Changes that were requested to the map (only being developed in English) have been completed
 - It is a high quality map that will assist users in navigating their way through the CHEO hospital
 - We have established the project timeline, with the first two weeks being requirements gathering and making sure that the stakeholder is good with the map we have
