@@ -5,4 +5,5 @@
 - The final 4 weeks will be an integration stage where we will work on integrating our map into the app and hopefully getting it into a pilot study
 - For testing, we will do manual testing as automated testing will be a bit more difficult to do
 - Each of the group members have a clear understanding of what needs to be done
+- Timeline of the project: first 2 weeks are requirements, 3 weeks of integration, 1 week of testing and pilot study
 - We are ready to kick-off the project
