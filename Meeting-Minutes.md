@@ -40,6 +40,11 @@
 <img width="785" alt="image" src="https://github.com/ranbir-brar/SEG4105_Project/assets/43392863/7f3b7545-a229-4309-bfb3-0ae08ed86388">
 
 
+##Updated hill chart (November 5 to November 11)
+<img width="984" alt="image" src="https://github.com/ranbir-brar/SEG4105_Project/assets/43392863/cceacbcb-1626-41df-acfc-f4f0bc66ab6c">
+
+
+
 
 
 
