@@ -1,5 +1,8 @@
 # **Weekly Meeting Minutes**
 - Takes place every Saturday @ 7:00 PM
+### Logs
+[November 4](https://github.com/ranbir-brar/SEG4105_Project/wiki/Meeting-Minutes#saturday-november-4--700-pm)
+[November 11](https://github.com/ranbir-brar/SEG4105_Project/wiki/Meeting-Minutes#saturday-november-11--700-pm)
 
 ## **Saturday November 4 @ 7:00 PM**
 - **Duration**: 30 minutes
