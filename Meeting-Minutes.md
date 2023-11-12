@@ -1,4 +1,5 @@
 # **Weekly Meeting Minutes**
+- Takes place every Saturday @ 7:00 PM
 
 ## **Saturday November 4 @ 7:00 PM**
 - **Duration**: 30 minutes
@@ -40,9 +41,32 @@
 <img width="785" alt="image" src="https://github.com/ranbir-brar/SEG4105_Project/assets/43392863/7f3b7545-a229-4309-bfb3-0ae08ed86388">
 
 
-##Updated hill chart (November 5 to November 11)
+## **Saturday November 4 @ 7:00 PM**
+- **Duration**: 30 minutes
+### Weekly Hill Chart
 <img width="984" alt="image" src="https://github.com/ranbir-brar/SEG4105_Project/assets/43392863/cceacbcb-1626-41df-acfc-f4f0bc66ab6c">
+### Pull Request Status
+- Number of requests past week: **0**
+- We are still in the requirements gathering stage. We are hoping to have our first pull request by the next weekly update
+### Meeting Minutes
+- Over the past week, we met with our stakeholders and discussed the map to use
+- It was decided to use the map with the surgery rooms as this is where the patients will most likely want to know where to go
+- Our next phase is to test the map quality
+- We will wrap up testing our map with the focus group and get input on it
+- We will continue to be mindful of the quality of the map, and make sure that the UI UX is not compromised
+- Also add any additional manual/automated tests to make sure that our app did not break (regression testing)
+- We've made good progress and we are optimistic this will be a good feature once implemented
 
+### Standup Notes
+#### Yasser Alnader
+- Continued reaching out to stakeholders to get input on the app as well as the usability of the map. There are no impediments and I plan to wrap up the map outreach and help the team more.
+ 
+#### Ranbir Brar
+- Began testing the zoomable feature on an image locally to see how it can be transferred to the map that we will be using. There are no impediments and I plan to continue working towards a prototype of the map. 
+
+#### Jason You
+- I worked on finding the exact map of the Children’s Hospital of Eastern Ontario (CHEO) based on stakeholder feedback. There are no impediments and I will work closely with Ranbir to get the map integrated in our app and hopefully have a pull request by the next weekly update. Below is the map we will be using:
+<img width="918" alt="image" src="https://github.com/ranbir-brar/SEG4105_Project/assets/43392863/ac782744-d576-4ad4-9436-3e887845d30c">
 
 
 
