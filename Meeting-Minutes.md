@@ -48,6 +48,7 @@
 - **Duration**: 30 minutes
 ### Weekly Hill Chart
 <img width="984" alt="image" src="https://github.com/ranbir-brar/SEG4105_Project/assets/43392863/cceacbcb-1626-41df-acfc-f4f0bc66ab6c">
+
 ### Pull Request Status
 - Number of requests past week: **0**
 - We are still in the requirements gathering stage. We are hoping to have our first pull request by the next weekly update
