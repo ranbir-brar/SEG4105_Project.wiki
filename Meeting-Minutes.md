@@ -3,6 +3,7 @@
 ### Logs
 - [November 4](https://github.com/ranbir-brar/SEG4105_Project/wiki/Meeting-Minutes#saturday-november-4--700-pm)
 - [November 11](https://github.com/ranbir-brar/SEG4105_Project/wiki/Meeting-Minutes#saturday-november-11--700-pm)
+- [November 18](https://github.com/ranbir-brar/SEG4105_Project/wiki/Meeting-Minutes#saturday-november-18--700-pm)
 
 ## **Saturday November 4 @ 7:00 PM**
 - **Duration**: 30 minutes
@@ -71,6 +72,39 @@
 #### Jason You
 - I worked on finding the exact map of the Children’s Hospital of Eastern Ontario (CHEO) based on stakeholder feedback. There are no impediments and I will work closely with Ranbir to get the map integrated in our app and hopefully have a pull request by the next weekly update. Below is the map we will be using:
 <img width="918" alt="image" src="https://github.com/ranbir-brar/SEG4105_Project/assets/43392863/ac782744-d576-4ad4-9436-3e887845d30c">
+
+
+## **Saturday November 18 @ 7:00 PM**
+- **Duration**: 30 minutes
+### Weekly Hill Chart
+<img width="1131" alt="image" src="https://github.com/ranbir-brar/SEG4105_Project/assets/43392863/791a1193-63b5-434c-80f3-bca8518ab9f8">
+
+### Pull Request Status
+- Number of requests past week: **0**
+- We are currently in the process of integrating the feature, we will have a pull request next week
+
+### Meeting Minutes
+- Over the past week, we've been wrapping up the pilot study and finished the `find map` and `test map quality` tasks
+- We began implementing the feature and so far it is promising
+- it integrates well with the app and will be of good use for future customers
+- We will continue testing and enhance usability of the feature before creating a pull request
+- We are confident that we'll be able to wrap up by the end of the shape up cycle
+
+<img width="284" alt="image" src="https://github.com/ranbir-brar/SEG4105_Project/assets/43392863/d3d5eb2d-4d5c-4fe2-b961-c41ddc02f5d6">
+
+https://github.com/ranbir-brar/SEG4105_Project/assets/43392863/31965a65-ef76-4050-8b95-258db42d0c30
+
+### Standup Notes
+#### Yasser Alnader
+- I wrapped up testing the map quality and reaching out to users for feedback. The next task I'll help with is integration of the feature into our app. There are no impediments that I am facing.
+ 
+#### Ranbir Brar
+- I continued testing the zoomable feature on an image locally to see how it can be transferred to the map that we will be using. There are no impediments and I plan to continue working towards a prototype of the map. 
+
+#### Jason You
+- I worked on helping the team implement the zoom in and zoom out functionality of the map. There are no impediments and I plan to continue testing and refining the feature. I am hoping to have a pull request by next week.
+
+
 
 
 
