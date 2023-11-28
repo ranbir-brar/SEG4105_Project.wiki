@@ -4,6 +4,7 @@
 - [November 4](https://github.com/ranbir-brar/SEG4105_Project/wiki/Meeting-Minutes#saturday-november-4--700-pm)
 - [November 11](https://github.com/ranbir-brar/SEG4105_Project/wiki/Meeting-Minutes#saturday-november-11--700-pm)
 - [November 18](https://github.com/ranbir-brar/SEG4105_Project/wiki/Meeting-Minutes#saturday-november-18--700-pm)
+- [November 25](https://github.com/ranbir-brar/SEG4105_Project/wiki/Meeting-Minutes#saturday-november-25--700-pm)
 
 ## **Saturday November 4 @ 7:00 PM**
 - **Duration**: 30 minutes
@@ -104,11 +105,38 @@ https://github.com/ranbir-brar/SEG4105_Project/assets/43392863/31965a65-ef76-405
 #### Jason You
 - I worked on helping the team implement the zoom in and zoom out functionality of the map. There are no impediments and I plan to continue testing and refining the feature. I am hoping to have a pull request by next week.
 
+## **Saturday November 25 @ 7:00 PM**
+- **Duration**: 30 minutes
+### Weekly Hill Chart
+<img width="800" alt="image" src="https://github.com/ranbir-brar/SEG4105_Project/assets/43392863/53487c91-66b4-435a-be8f-f1d51328c0b1">
+
+### Pull Request Status
+- Number of requests past week: **1**
+<img width="1508" alt="image" src="https://github.com/ranbir-brar/SEG4105_Project/assets/43392863/6797c95b-e128-426c-ace3-d9629505d5d2">
+
+- We finalized the feature and created a pull request to be merged into our development branch
+
+### Meeting Minutes
+- We've now successfully completed our scope of the project
+- Our 6 week cycle has now come to a close with us completing the desired feature
+- We won't be merging this yet because our client still needs to verify it
+- We plan to pass this onto the next cohort of students who will be taking over our project
+- The map has been thoroughly tested for both usability and making sure that there weren't any bugs introduced
+
+<img width="222" alt="image" src="https://github.com/ranbir-brar/SEG4105_Project/assets/43392863/057f2120-60eb-4959-a3d5-e3e20f08367c">
 
 
+https://github.com/ranbir-brar/SEG4105_Project/assets/43392863/cdd04fa4-e3ee-4e5e-ae74-e75f50a8b463
 
+### Standup Notes
+#### Yasser Alnader
+- I wholeheartedly wrapped up client outreach and making sure that we met the client's needs. No impediments and I've completed all required work. 
+ 
+#### Ranbir Brar
+- I continued testing the zoomable feature on an image locally to see how it can be transferred to the map that we will be using. Additionally, I enthusiastically did the regression testing to ensure no breaking changes to the app! No impediments and I've completed all required work. 
 
-
+#### Jason You
+- I worked on creating the pull request and making sure that the feature was well integrated with our map.  No impediments and I've completed all required work. 
 
 
 
